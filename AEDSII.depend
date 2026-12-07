@@ -1,0 +1,67 @@
+# depslib dependency file v1.0
+1793803466 source:/home/Sanfona/Downloads/AEDSII-TP1-main/arvore_binaria.c
+	"arvore_binaria.h"
+
+1793803466 /home/Sanfona/Downloads/AEDSII-TP1-main/arvore_binaria.h
+	<stdio.h>
+	<stdlib.h>
+	"funcionarios.h"
+
+1793803466 /home/Sanfona/Downloads/AEDSII-TP1-main/funcionarios.h
+	<stdio.h>
+
+1793803466 source:/home/Sanfona/Downloads/AEDSII-TP1-main/funcionario.c
+	<stdlib.h>
+	<string.h>
+	"funcionarios.h"
+
+1793803466 source:/home/Sanfona/Downloads/AEDSII-TP1-main/intercalacao.c
+	"intercalacao.h"
+	"funcionarios.h"
+	<limits.h>
+	<stdio.h>
+	<stdlib.h>
+
+1793803466 /home/Sanfona/Downloads/AEDSII-TP1-main/intercalacao.h
+	"lista.h"
+	"pilha.h"
+
+1793803466 /home/Sanfona/Downloads/AEDSII-TP1-main/lista.h
+
+1793803466 /home/Sanfona/Downloads/AEDSII-TP1-main/pilha.h
+	"funcionarios.h"
+
+1793803466 source:/home/Sanfona/Downloads/AEDSII-TP1-main/lista.c
+	<stdlib.h>
+	<stdio.h>
+	<string.h>
+	"lista.h"
+
+1793803466 source:/home/Sanfona/Downloads/AEDSII-TP1-main/manipulacao_arquivos.c
+	<stdlib.h>
+	"manipulacao_arquivos.h"
+	"funcionarios.h"
+	"math.h"
+
+1793803466 /home/Sanfona/Downloads/AEDSII-TP1-main/manipulacao_arquivos.h
+	<stdio.h>
+
+1793803466 source:/home/Sanfona/Downloads/AEDSII-TP1-main/ordenacao_busca.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	"funcionarios.h"
+
+1793803466 source:/home/Sanfona/Downloads/AEDSII-TP1-main/particoes.c
+	"funcionarios.h"
+	<stdlib.h>
+	<limits.h>
+	"particoes.h"
+
+1793803466 /home/Sanfona/Downloads/AEDSII-TP1-main/particoes.h
+	<stdio.h>
+	"lista.h"
+
+1793803466 source:/home/Sanfona/Downloads/AEDSII-TP1-main/pilha.c
+	"pilha.h"
+
